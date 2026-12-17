@@ -1,0 +1,1676 @@
+/* =========================================
+   HOME / ADVENTURE HUB
+========================================= */
+.home-hero {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.quest-card {
+  background: var(--bg-panel);
+  border: 2px solid var(--border-strong);
+  border-radius: 16px;
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.card-body-pad {
+  padding: 18px 20px 20px;
+}
+
+.quest-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.quest-top h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--ink);
+}
+
+.quest-top p {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.quest-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.quest-step {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 13px 14px;
+  border-radius: 14px;
+  background: #f8fafc;
+  border: 1.5px solid var(--border-soft);
+  text-align: left;
+  transition: transform 0.12s ease, border-color 0.12s ease, background 0.12s ease;
+}
+
+.quest-step:hover {
+  transform: translateY(-2px);
+  background: #fff;
+  border-color: var(--lego-blue);
+}
+
+.quest-step.done {
+  background: var(--grass-soft);
+  border-color: #a7f3d0;
+}
+
+.quest-step-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11.5px;
+  font-weight: 800;
+  color: var(--ink-muted);
+}
+
+.quest-step-title {
+  font-size: 14.5px;
+  font-weight: 900;
+  color: var(--ink);
+}
+
+.quest-step-meta {
+  font-size: 12px;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.quest-footer {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 4px;
+}
+
+.quest-tip {
+  font-size: 13px;
+  color: var(--ink-muted);
+  font-weight: 700;
+}
+
+.inline-link {
+  color: var(--lego-blue);
+  font-weight: 800;
+  text-decoration: underline;
+  padding: 0;
+}
+
+.hero-side-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-panel);
+  border: 2px solid var(--border-strong);
+  border-radius: 16px;
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.hero-avatar-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.hero-avatar-box {
+  width: 66px;
+  height: 66px;
+  border-radius: 14px;
+  background: #f8fafc;
+  border: 1.5px solid var(--border-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hero-name {
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--ink);
+}
+
+.hero-meta {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  margin-top: 2px;
+}
+
+.hero-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.mini-stat {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 9px 8px;
+  text-align: center;
+  border: 1px solid var(--border-soft);
+}
+.mini-stat strong {
+  display: block;
+  font-size: 17px;
+  font-weight: 900;
+  color: var(--ink);
+}
+.mini-stat span {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #78350f;
+}
+
+/* Biome Dual-Track Map */
+.track-section {
+  margin-bottom: 26px;
+}
+
+.track-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.track-header h3 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.biome-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 16px;
+}
+
+.biome-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px;
+  border-radius: 18px;
+  background: #fff;
+  border: 2.5px solid var(--border-soft);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.14s ease, border-color 0.14s ease;
+}
+
+.biome-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--lego-blue);
+}
+
+.biome-banner {
+  height: 10px;
+  border-radius: 999px;
+  margin-bottom: 4px;
+}
+
+.biome-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.biome-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 900;
+}
+
+.biome-desc {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-muted);
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.biome-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+/* =========================================
+   PHONICS LAB (音标矿洞)
+========================================= */
+.phonics-tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.tab-chip {
+  padding: 9px 16px;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 14px;
+  background: #fff;
+  border: 2px solid var(--border-soft);
+  color: var(--ink-muted);
+}
+
+.tab-chip.active {
+  background: var(--gold);
+  border-color: var(--gold-dark);
+  color: #fff;
+  box-shadow: 0 3px 0 var(--gold-dark);
+}
+
+.phonics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 14px;
+}
+
+.phonics-card {
+  background: #fff;
+  border: 2.5px solid var(--border-soft);
+  border-radius: 18px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.12s ease, border-color 0.12s ease;
+}
+
+.phonics-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold);
+}
+
+.phonics-symbol-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.phonics-letters {
+  font-size: 28px;
+  font-weight: 900;
+  color: var(--lego-blue);
+}
+
+.phonics-tip {
+  font-size: 13px;
+  color: var(--ink-muted);
+  font-weight: 700;
+  background: #fffbeb;
+  padding: 7px 10px;
+  border-radius: 10px;
+  border: 1.5px solid #fde68a;
+}
+
+.phonics-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.example-word-btn {
+  padding: 5px 10px;
+  border-radius: 9px;
+  background: #f1f5f9;
+  font-weight: 800;
+  font-size: 13.5px;
+  color: var(--ink);
+  border: 1.5px solid #cbd5e1;
+}
+.example-word-btn:hover {
+  background: #dbeafe;
+  border-color: var(--lego-blue);
+  color: var(--lego-blue);
+}
+
+/* Complete 48-IPA Interactive Board */
+.ipa48-layout {
+  display: grid;
+  grid-template-columns: 1.45fr 0.9fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.ipa48-board {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ipa-group-box {
+  background: #fff;
+  border: 2.5px solid var(--border-soft);
+  border-radius: 18px;
+  padding: 15px 16px;
+  box-shadow: var(--shadow-card);
+}
+
+.ipa-group-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.ipa-tile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+  gap: 8px;
+}
+
+.ipa-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 6px 8px;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  font-weight: 900;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.1s ease;
+}
+
+.ipa-tile:hover {
+  transform: translateY(-2px);
+  filter: brightness(0.98);
+}
+
+.ipa-tile:active {
+  transform: translateY(2px);
+}
+
+.ipa-tile-sym {
+  font-family: "Lucida Sans Unicode", "Segoe UI", var(--font-main);
+  font-size: 19px;
+  line-height: 1.15;
+}
+
+.ipa-tile-hint {
+  font-size: 11px;
+  font-weight: 700;
+  opacity: 0.78;
+  margin-top: 2px;
+}
+
+.ipa-tile-red { background: #fee2e2; color: #991b1b; box-shadow: 0 3px 0 #fca5a5; }
+.ipa-tile-orange { background: #ffedd5; color: #9a3412; box-shadow: 0 3px 0 #fdba74; }
+.ipa-tile-yellow { background: #fef9c3; color: #854d0e; box-shadow: 0 3px 0 #fde047; }
+.ipa-tile-blue { background: #dbeafe; color: #1e40af; box-shadow: 0 3px 0 #93c5fd; }
+.ipa-tile-purple { background: #ede9fe; color: #5b21b6; box-shadow: 0 3px 0 #c4b5fd; }
+
+.ipa-tile.selected {
+  border-color: #1e293b;
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 5px 0 #1e293b;
+  z-index: 2;
+}
+
+.ipa-check {
+  position: absolute;
+  top: 3px;
+  right: 5px;
+  font-size: 11px;
+  font-weight: 900;
+  color: #059669;
+}
+
+.ipa-detail-card {
+  position: sticky;
+  top: 84px;
+  background: #fff;
+  border: 3px solid var(--lego-blue);
+  border-radius: 22px;
+  padding: 18px;
+  box-shadow: var(--shadow-card);
+}
+
+.ipa-big-stage {
+  text-align: center;
+  background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+  border: 2px solid #bfdbfe;
+  border-radius: 16px;
+  padding: 18px 14px;
+  margin-top: 12px;
+}
+
+.ipa-big-symbol {
+  font-family: "Lucida Sans Unicode", "Segoe UI", var(--font-main);
+  font-size: 52px;
+  font-weight: 900;
+  color: var(--lego-blue-dark);
+  line-height: 1.1;
+}
+
+.ipa-example-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 2px solid var(--border-soft);
+  text-align: left;
+  transition: all 0.12s ease;
+}
+
+.ipa-example-row:hover {
+  background: #eff6ff;
+  border-color: var(--lego-blue);
+}
+
+@media (max-width: 960px) {
+  .ipa48-layout {
+    grid-template-columns: 1fr;
+  }
+  .ipa-detail-card {
+    position: static;
+  }
+}
+
+/* =========================================
+   CRAFTING TABLE (工作台合词)
+========================================= */
+.unit-selector-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.crafting-workspace {
+  display: grid;
+  grid-template-columns: 1.25fr 0.95fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.mc-table-frame {
+  background: linear-gradient(180deg, #deb178 0%, #c89253 100%);
+  border: 4px solid #6e471f;
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: inset 0 4px 0 rgba(255,255,255,0.35), 0 8px 0 #563514;
+}
+
+.mc-table-inner {
+  background: #f8f3e8;
+  border: 3px solid #9c6b36;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.stage-pills {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.stage-pill {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 800;
+  background: #e2e8f0;
+  color: #475569;
+}
+.stage-pill.active {
+  background: var(--lego-blue);
+  color: #fff;
+}
+.stage-pill.done {
+  background: var(--emerald);
+  color: #fff;
+}
+
+.word-showcase {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #fff;
+  border: 2px solid #e5dcc8;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 18px;
+}
+
+.pixel-item-stage {
+  width: 96px;
+  height: 96px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #eef6ff 0%, #e0f2fe 100%);
+  border: 3px solid #93c5fd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.crafting-slots-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 18px 0;
+  padding: 16px;
+  background: #c6c6c6;
+  border: 3px solid #555;
+  border-radius: 14px;
+  box-shadow: inset 0 4px 0 #8b8b8b;
+}
+
+.craft-slot {
+  min-width: 68px;
+  height: 62px;
+  padding: 0 12px;
+  background: #8b8b8b;
+  border-top: 3px solid #4a4a4a;
+  border-left: 3px solid #4a4a4a;
+  border-right: 3px solid #e0e0e0;
+  border-bottom: 3px solid #e0e0e0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 900;
+  color: #fff;
+  cursor: pointer;
+}
+
+.craft-slot.filled {
+  background: #3b82f6;
+  border-color: #1d4ed8;
+  box-shadow: inset 0 3px 0 rgba(255,255,255,0.28);
+  animation: popIn 0.16s ease;
+}
+
+.craft-slot.correct {
+  background: var(--emerald);
+  border-color: var(--emerald-dark);
+}
+
+.craft-arrow {
+  font-size: 26px;
+  font-weight: 900;
+  color: #475569;
+  margin: 0 4px;
+}
+
+.craft-result-slot {
+  width: 74px;
+  height: 74px;
+  background: #7c7c7c;
+  border: 3px solid #374151;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.craft-result-slot.crafted {
+  background: #fef08a;
+  border-color: #ca8a04;
+  box-shadow: 0 0 18px rgba(250, 204, 21, 0.7);
+  animation: popIn 0.3s ease;
+}
+
+.tile-bank {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.mc-tile {
+  min-width: 54px;
+  height: 50px;
+  padding: 0 14px;
+  border-radius: 10px;
+  background: #fff;
+  border: 2.5px solid #94a3b8;
+  box-shadow: 0 4px 0 #64748b;
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--ink);
+  transition: transform 0.08s ease;
+}
+.mc-tile:hover:not(:disabled) {
+  background: #eff6ff;
+  border-color: var(--lego-blue);
+  transform: translateY(-2px);
+}
+.mc-tile:disabled {
+  opacity: 0.35;
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #64748b;
+}
+
+.hotbar-card {
+  background: #fff;
+  border: 2.5px solid var(--border-soft);
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: var(--shadow-card);
+}
+
+.word-list-mini {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.word-chip-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 11px;
+  border-radius: 11px;
+  border: 2px solid var(--border-soft);
+  background: #f8fafc;
+  font-size: 13.5px;
+  font-weight: 800;
+  text-align: left;
+}
+.word-chip-item.current {
+  border-color: var(--lego-blue);
+  background: #eff6ff;
+}
+.word-chip-item.mastered {
+  border-color: #86efac;
+  background: #f0fdf4;
+}
+
+/* Word Expansion Tree (工作台词汇拓展树) */
+.expansion-card {
+  margin-top: 16px;
+  background: #ffffff;
+  border: 2.5px solid #86efac;
+  border-radius: 18px;
+  padding: 16px 18px;
+  box-shadow: 0 4px 0 rgba(22, 163, 74, 0.14);
+}
+
+.expansion-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  font-size: 15.5px;
+  color: #14532d;
+}
+
+.expansion-section {
+  margin-bottom: 12px;
+}
+
+.expansion-label {
+  font-size: 12.5px;
+  font-weight: 900;
+  color: var(--ink-muted);
+  margin-bottom: 7px;
+}
+
+.expansion-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.exp-word-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border-radius: 11px;
+  background: #f0fdf4;
+  border: 1.5px solid #bbf7d0;
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--ink);
+  transition: all 0.12s ease;
+}
+
+.exp-word-btn:hover {
+  background: #dcfce7;
+  border-color: var(--grass);
+  transform: translateY(-1px);
+}
+
+.exp-rel {
+  font-size: 10.5px;
+  font-weight: 900;
+  background: #16a34a;
+  color: #fff;
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+.exp-ipa {
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 700;
+}
+
+.exp-zh {
+  font-size: 12.5px;
+  color: #166534;
+}
+
+.exp-phrase-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 12px;
+  border-radius: 11px;
+  background: #eff6ff;
+  border: 1.5px solid #bfdbfe;
+  font-size: 13.5px;
+  font-weight: 800;
+  color: #1e3a8a;
+  transition: all 0.12s ease;
+}
+
+.exp-phrase-btn:hover {
+  background: #dbeafe;
+  border-color: var(--lego-blue);
+  transform: translateY(-1px);
+}
+
+.expansion-sentences {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.exp-sent-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1.5px solid var(--border-soft);
+  text-align: left;
+  transition: all 0.12s ease;
+}
+
+.exp-sent-row:hover {
+  background: #fffbeb;
+  border-color: var(--gold);
+}
+
+.exp-sent-en {
+  font-size: 14.5px;
+  font-weight: 900;
+  color: var(--ink);
+}
+
+.exp-sent-zh {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  margin-top: 2px;
+}
+
+/* NCE1 Teacher's Book Grammar Notes */
+.nce-teacher-banner {
+  background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%);
+  border: 2px solid #6ee7b7;
+  border-radius: 14px;
+  padding: 12px 15px;
+  margin-bottom: 16px;
+}
+
+.nce-teacher-banner strong {
+  font-size: 14px;
+  color: #065f46;
+}
+
+.nce-teacher-banner p {
+  margin: 5px 0 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: #047857;
+  line-height: 1.55;
+}
+
+.nce-grammar-box {
+  margin-top: 10px;
+  padding: 11px 13px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1.5px solid #a7f3d0;
+  border-left: 5px solid var(--emerald);
+  text-align: left;
+}
+
+.nce-grammar-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 13.5px;
+  color: #065f46;
+}
+
+.nce-grammar-rule {
+  margin: 6px 0 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+.nce-grammar-pattern {
+  margin-top: 8px;
+  padding-top: 7px;
+  border-top: 1px dashed #cbd5e1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  font-weight: 700;
+  color: #1e40af;
+}
+
+/* =========================================
+   LEGO SENTENCE BUILDER (乐高拼句)
+========================================= */
+.lego-legend {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.legend-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 800;
+}
+
+.lego-plate {
+  background-color: #e8f5e9;
+  background-image: radial-gradient(#c8e6c9 3px, transparent 3.5px);
+  background-size: 22px 22px;
+  border: 4px solid #66bb6a;
+  border-radius: 20px;
+  padding: 22px;
+  min-height: 132px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 16px 0;
+  box-shadow: inset 0 4px 10px rgba(22, 101, 52, 0.12);
+}
+
+.lego-plate-empty {
+  color: #388e3c;
+  font-weight: 800;
+  font-size: 15px;
+  width: 100%;
+  text-align: center;
+}
+
+.lego-hinge-box {
+  background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  border: 2.5px solid #f59e0b;
+  border-radius: 18px;
+  padding: 18px;
+  margin-top: 18px;
+}
+
+.hinge-stage {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+
+.custom-sentence-studio {
+  margin-top: 16px;
+  background: #f0fdf4;
+  border: 2px solid #86efac;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.slot-picked {
+  background: var(--lego-blue) !important;
+  border-color: var(--lego-blue-dark) !important;
+  color: #fff !important;
+}
+
+/* =========================================
+   NCE1 THEATER (新概念乐高剧场)
+========================================= */
+.nce-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.nce-lesson-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nce-lesson-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #fff;
+  border: 2px solid var(--border-soft);
+  text-align: left;
+  transition: all 0.12s ease;
+}
+
+.nce-lesson-btn:hover { border-color: var(--lego-purple); }
+.nce-lesson-btn.active {
+  background: #f5f3ff;
+  border-color: var(--lego-purple);
+  box-shadow: 0 4px 0 rgba(109, 40, 217, 0.18);
+}
+
+.comic-stage {
+  background: #fff;
+  border: 3px solid var(--border-soft);
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: var(--shadow-card);
+}
+
+.comic-line {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 14px;
+  border-radius: 16px;
+  background: #f8fafc;
+  border: 2px solid #e2e8f0;
+  margin-bottom: 12px;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.comic-line.right {
+  flex-direction: row-reverse;
+  background: #f5f3ff;
+  border-color: #ddd6fe;
+}
+
+.comic-line.speaking {
+  border-color: var(--gold);
+  background: #fffbeb;
+}
+
+.minifig-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: 68px;
+  flex-shrink: 0;
+}
+
+.minifig-name {
+  font-size: 11.5px;
+  font-weight: 900;
+  color: var(--ink-muted);
+}
+
+.bubble-content {
+  flex: 1;
+}
+
+.bubble-en {
+  font-size: 19px;
+  font-weight: 900;
+  color: var(--ink);
+  margin: 0 0 6px;
+  line-height: 1.35;
+}
+
+.bubble-zh {
+  font-size: 14px;
+  color: var(--ink-muted);
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.xray-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1.5px dashed #cbd5e1;
+}
+
+.bubble-controls {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+/* =========================================
+   SLIME DEFENSE (错题史莱姆防卫战)
+========================================= */
+.battle-arena {
+  background: linear-gradient(180deg, #dbeafe 0%, #dcfce7 65%, #86efac 100%);
+  border: 4px solid #16a34a;
+  border-radius: 22px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+}
+
+.slime-stage {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 20px;
+  margin: 18px 0 24px;
+  flex-wrap: wrap;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SANDBOX BASE (我的方块基地)
+========================================= */
+.base-layout {
+  display: grid;
+  grid-template-columns: 1fr 310px;
+  gap: 20px;
+  align-items: start;
+}
+
+.base-canvas-wrap {
+  background: linear-gradient(180deg, #bae6fd 0%, #e0f2fe 58%, #86efac 58%, #4ade80 100%);
+  border: 4px solid #0284c7;
+  border-radius: 22px;
+  padding: 18px;
+  box-shadow: var(--shadow-card);
+}
+
+.base-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 3px;
+  background: rgba(255, 255, 255, 0.25);
+  padding: 6px;
+  border-radius: 14px;
+  border: 2px solid rgba(15, 23, 42, 0.14);
+}
+
+.base-cell {
+  aspect-ratio: 1 / 1;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.26);
+  border: 1px dashed rgba(15, 23, 42, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  cursor: pointer;
+  transition: transform 0.08s ease, background 0.08s ease;
+  user-select: none;
+}
+
+.base-cell:hover {
+  transform: scale(1.08);
+  border-color: #0284c7;
+  z-index: 2;
+}
+
+.base-cell.filled {
+  border: 2px solid rgba(0, 0, 0, 0.22);
+  box-shadow: inset 0 3px 0 rgba(255,255,255,0.35), inset 0 -3px 0 rgba(0,0,0,0.2);
+}
+
+.block-palette {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.palette-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 10px;
+  border-radius: 12px;
+  border: 2px solid var(--border-soft);
+  background: #fff;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.palette-item.selected {
+  border-color: var(--lego-blue);
+  background: #eff6ff;
+  box-shadow: 0 3px 0 rgba(37, 99, 235, 0.2);
+}
+
+.palette-item.locked {
+  opacity: 0.55;
+  background: #f1f5f9;
+}
+
+/* =========================================
+   MENTOR PANEL (哥姐/家长看板)
+========================================= */
+.mentor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 18px;
+}
+
+.radar-row {
+  margin-bottom: 12px;
+}
+
+.radar-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.radar-label span:last-child {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.reward-ticket {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #fffbeb;
+  border: 2px dashed #f59e0b;
+  margin-bottom: 10px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 2px solid var(--border-soft);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* =========================================
+   UNIFIED DUAL-TRACK ADVENTURE MAPS (CLEAN & CALM)
+   ========================================= */
+.unified-tracks-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.unified-track-card {
+  background: var(--bg-panel);
+  border: 2px solid var(--border-strong);
+  border-radius: 16px;
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.block-legend-inline {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink-light);
+  background: #f8fafc;
+  padding: 2px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border-soft);
+}
+
+.unified-track-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 20px 8px;
+}
+
+.unified-track-title {
+  margin: 6px 0 2px;
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--ink);
+}
+
+.unified-track-sub {
+  margin: 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.track-pct-text {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--ink-muted);
+}
+
+.stage-pills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 4px 20px 0;
+}
+
+.stage-chip {
+  padding: 4px 10px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border-soft);
+  background: #f8fafc;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--ink-muted);
+  transition: all 0.12s ease;
+}
+
+.stage-chip:hover {
+  border-color: var(--lego-purple);
+  color: var(--lego-purple);
+}
+
+.stage-chip.active {
+  background: var(--lego-purple-soft);
+  border-color: var(--lego-purple);
+  color: var(--lego-purple-dark);
+}
+
+.map-trail-scroll {
+  overflow-x: auto;
+  overflow-y: visible;
+  padding: 76px 18px 16px;
+}
+
+.map-trail {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  min-width: 440px;
+  gap: 6px;
+}
+
+.map-trail-line {
+  position: absolute;
+  top: 17px;
+  left: 24px;
+  right: 24px;
+  height: 12px;
+  border-radius: 4px;
+  background-color: #cbd5e1;
+  background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.45) 0 10px, transparent 10px 14px);
+  border: 2px solid #94a3b8;
+  z-index: 1;
+}
+
+.map-trail-fill {
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  height: 12px;
+  border-radius: 4px;
+  background-color: var(--grass);
+  background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.28) 0 10px, transparent 10px 14px);
+  border: 2px solid var(--grass-dark);
+  transition: width 0.35s ease;
+}
+
+.unified-track-card.track-nce .map-trail-fill {
+  background-color: var(--lego-purple);
+  border-color: var(--lego-purple-dark);
+}
+
+.map-node {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  background: none;
+  border: none;
+  padding: 0 2px;
+  cursor: pointer;
+  flex: 1;
+  min-width: 50px;
+  font-family: inherit;
+}
+
+.map-node-tile {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  background: #fff;
+  border: 2px solid #64748b;
+  box-shadow: 0 4px 0 #475569;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  line-height: 0;
+  transition: transform 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.map-node:hover .map-node-tile {
+  transform: translateY(-3px);
+  border-color: var(--lego-blue);
+  box-shadow: 0 6px 0 var(--lego-blue-dark);
+}
+
+.map-node.done .map-node-tile {
+  border-color: #d97706;
+  box-shadow: 0 4px 0 #92400e;
+}
+
+.unified-track-card.track-nce .map-node.done .map-node-tile {
+  border-color: #0284c7;
+  box-shadow: 0 4px 0 #0369a1;
+}
+
+.map-node.active .map-node-tile {
+  border-color: var(--gold);
+  box-shadow: 0 4px 0 var(--gold-dark), 0 0 0 3px rgba(245, 158, 11, 0.28);
+}
+
+.map-node.selected .map-node-tile {
+  border-color: var(--lego-blue);
+  box-shadow: 0 4px 0 var(--lego-blue-dark), 0 0 0 3px rgba(37, 99, 235, 0.28);
+}
+
+.map-node-label {
+  font-size: 11.5px;
+  font-weight: 800;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.map-node-pct {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--ink-light);
+}
+
+.map-node.done .map-node-pct {
+  color: var(--grass-dark);
+}
+
+.map-node.selected .map-node-label {
+  color: var(--lego-blue);
+}
+
+.map-walker {
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.map-walker-bubble {
+  font-size: 10.5px;
+  font-weight: 800;
+  color: #fff;
+  background: var(--grass);
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+  margin-bottom: 2px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.14);
+}
+
+.unified-track-card.track-nce .map-walker-bubble {
+  background: var(--lego-purple);
+}
+
+.map-walker-fig {
+  animation: legoWalk 0.9s ease-in-out infinite;
+  transform-origin: bottom center;
+  line-height: 0;
+}
+
+.map-walker-shadow {
+  width: 22px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.18);
+  margin-top: -2px;
+  animation: legoWalkShadow 0.9s ease-in-out infinite;
+}
+
+@keyframes legoWalk {
+  0%, 100% { transform: translateY(0) rotate(-4deg); }
+  25% { transform: translateY(-4px) rotate(0deg); }
+  50% { transform: translateY(0) rotate(4deg); }
+  75% { transform: translateY(-4px) rotate(0deg); }
+}
+
+@keyframes legoWalkShadow {
+  0%, 50%, 100% { transform: scaleX(1); opacity: 0.25; }
+  25%, 75% { transform: scaleX(0.75); opacity: 0.14; }
+}
+
+/* Inline Expanded Chapter Detail Panel (Zero Nested Boxes) */
+.track-detail-panel {
+  background: #f8fafc;
+  border-top: 1.5px solid var(--border-soft);
+  padding: 16px 20px 18px;
+}
+
+.track-detail-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.track-detail-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--ink);
+}
+
+.track-detail-desc {
+  margin: 5px 0 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+.track-detail-bridge {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--lego-purple);
+}
+
+.track-detail-stat {
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--grass-dark);
+  flex-shrink: 0;
+}
+
+.track-detail-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.track-detail-meta {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.track-detail-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* =========================================
+   LEARNING BUILD SHOWCASE (CASTLE & VILLAGE)
+   ========================================= */
+.build-showcase-card {
+  background: var(--bg-panel);
+  border: 2px solid var(--border-strong);
+  border-radius: 16px;
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  margin-bottom: 22px;
+}
+
+.build-showcase-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 14px 20px 10px;
+}
+
+.build-showcase-head h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 900;
+  color: var(--ink);
+}
+
+.build-showcase-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  padding: 0 20px 18px;
+}
+
+.build-scene-box {
+  background: #f8fafc;
+  border: 1.5px solid var(--border-soft);
+  border-radius: 14px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.build-scene-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.build-scene-next {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+@media (max-width: 1020px) {
+  .home-hero,
+  .build-showcase-grid,
+  .unified-tracks-grid,
+  .crafting-workspace,
+  .nce-layout,
+  .base-layout {
+    grid-template-columns: 1fr;
+  }
+  .quest-steps {
+    grid-template-columns: 1fr;
+  }
+}

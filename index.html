@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>方块英语大世界 · BlockCraft English</title>
+  <link rel="stylesheet" href="css/tokens.css?v=20261217h" />
+  <link rel="stylesheet" href="css/layout.css?v=20261217g" />
+  <link rel="stylesheet" href="css/modules.css?v=20261217h" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top HUD Bar -->
+    <header class="hud-bar">
+      <div class="hud-left">
+        <button class="brand-logo" id="btn-go-home" title="回到冒险营地">
+          <span class="brand-cube" aria-hidden="true"></span>
+          <span class="brand-text">
+            <strong>方块英语大世界</strong>
+            <small>PEP小学英语 × 新概念第1册</small>
+          </span>
+        </button>
+      </div>
+
+      <nav class="hud-nav" aria-label="主导航">
+        <button class="nav-pill" data-route="home">🗺️ 冒险地图</button>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <button class="nav-pill" data-route="phonics">🔊 音标</button>
+        <button class="nav-pill" data-route="crafting">⚒️ 合词</button>
+        <button class="nav-pill" data-route="lego">🧱 拼句</button>
+        <button class="nav-pill" data-route="nce">🎭 剧场</button>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <button class="nav-pill" data-route="slime" id="nav-slime">
+          👾 防卫战 <span class="badge-count" id="hud-slime-count">0</span>
+        </button>
+        <button class="nav-pill nav-pill-base" data-route="base">🏰 基地</button>
+      </nav>
+
+      <div class="hud-right">
+        <div class="mc-hotbar" aria-label="勇者物品栏">
+          <div class="mc-slot" title="连续学习天数">
+            <span class="mc-slot-ico">🔥</span>
+            <span class="pixel-num mc-slot-val" id="hud-streak-val">1</span>
+            <span class="mc-slot-unit">天</span>
+          </div>
+          <div class="mc-slot mc-slot-gem" title="拥有钻石（可兑换方块和现实奖励）">
+            <span class="mc-slot-ico">💎</span>
+            <span class="pixel-num mc-slot-val" id="hud-emerald-val">0</span>
+          </div>
+          <div class="mc-slot mc-slot-lv" title="勇者等级与升级进度条">
+            <div class="mc-lv-top">
+              <span class="mc-slot-ico">⭐</span>
+              <span class="pixel-num">Lv.<strong id="hud-level-val">1</strong></span>
+            </div>
+            <div class="mc-xp-bar" aria-hidden="true">
+              <div class="mc-xp-fill" id="hud-xp-fill" style="width:0%"></div>
+            </div>
+          </div>
+        </div>
+        <button class="btn-icon-hud" id="btn-sound-toggle" title="音效开关">🔊</button>
+        <button class="btn-icon-hud btn-mentor" data-route="mentor" title="姐姐看板">🛡️</button>
+      </div>
+    </header>
+
+    <!-- Main Dynamic View Container -->
+    <main id="main-view" class="main-view" role="main"></main>
+
+    <!-- Toast / Celebration Layer -->
+    <div id="toast-layer" class="toast-layer" aria-live="polite"></div>
+    <div id="modal-root" class="modal-root" aria-hidden="true"></div>
+  </div>
+
+  <!-- Curriculum Data -->
+  <script src="data/phonics.js?v=20261217b"></script>
+  <script src="data/pep.js?v=20261217b"></script>
+  <script src="data/nce1.js?v=20261217b"></script>
+  <script src="data/nce1_s1b.js?v=20261217b"></script>
+  <script src="data/nce1_s2.js?v=20261217b"></script>
+  <script src="data/nce1_s3.js?v=20261217b"></script>
+  <script src="data/nce1_s4.js?v=20261217b"></script>
+  <script src="data/nce1_s5.js?v=20261217b"></script>
+  <script src="data/nce1_s6.js?v=20261217b"></script>
+  <script src="data/wordExpansions.js?v=20261217k"></script>
+  <script src="data/rewards.js?v=20261217b"></script>
+  <script src="data/audioMap.js?v=20261217k"></script>
+
+  <!-- Core Engines -->
+  <script src="js/art.js?v=20261217h"></script>
+  <script src="js/fx.js?v=20261217h"></script>
+  <script src="js/originalAudio.js?v=20261217b"></script>
+  <script src="js/audio.js?v=20261217b"></script>
+  <script src="js/state.js?v=20261217j"></script>
+
+  <!-- Views -->
+  <script src="js/views/home.js?v=20261217j"></script>
+  <script src="js/views/phonicsLab.js?v=20261217h"></script>
+  <script src="js/views/craftingTable.js?v=20261217k"></script>
+  <script src="js/views/legoBuilder.js?v=20261217h"></script>
+  <script src="js/views/nceTheater.js?v=20261217h"></script>
+  <script src="js/views/slimeDefense.js?v=20261217h"></script>
+  <script src="js/views/sandboxBase.js?v=20261217j"></script>
+  <script src="js/views/mentorPanel.js?v=20261217j"></script>
+
+  <!-- App Bootstrap -->
+  <script src="js/app.js?v=20261217g"></script>
+</body>
+</html>
